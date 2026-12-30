@@ -1,0 +1,17 @@
+CREATE TABLE Dim_Data (
+    Date_Id INTEGER PRIMARY KEY,
+    FullDate DATE NOT NULL UNIQUE,
+    Day INTEGER NOT NULL,
+    Week INTEGER NOT NULL,
+    Month INTEGER NOT NULL,
+    Quarter INTEGER NOT NULL,
+    Year INTEGER NOT NULL,
+    ISOWeekYear INTEGER NOT NULL
+);
+
+CREATE TABLE Dim_franquia(
+	Franch_id VARCHAR PRIMARY KEY,
+	FranchRegion VARCHAR(100) NOT NULL,
+	FranchRegionPostalCode INTEGER (20) NOT NULL,
+	FranchModelType VARCHAR(100) NOT NULL
+)
